@@ -107,17 +107,18 @@ Celý projekt je udržován ve verzovacím systému a v cloudu Unity.
 Kód by měl být řádně dokumentován a měl by dodržovat konvence programovacího jazyka C#.
 Kód by měl být napsán co možno nejvíce obecně pro snadnou škálovatelnost a údržbu.
 Cíl hry by měl být zabavit uživatele déle jak na pár minut a díky možnosti více hráčů by měl uživatele si hru zahrát znovu. 
-## 6.	Ostatní požadavky
+## 6. Ostatní požadavky
+
 Hra by neměla porušovat smlouvu třetí strany, tj. žádné zvukové stopy, které nemají licenci ani jiné média.
-Dodatek A: Slovníček
+### Dodatek A: Slovníček
 RPG = Hra na hrdiny.
 PvP = Hráč versus Hráč.
 Herní engine = Herní engine je nejzákladnější jádro hry, které navenek nabízí API pro komunikaci s ním.
 Fullscreen = Možnost spuštění hry na celou obrazovku.
 Main screen = Hlavní obrazovka, kde se ocitne hráč při spuštění hry.
-Dodatek B: Analytické modely
+### Dodatek B: Analytické modely
 -
-Dodatek C: Seznam úkolů
+### Dodatek C: Seznam úkolů
 Vytvoření základní grafiky.
 Vytvoření sbíratelných fragmentů.
 Vytvoření GameManagera.
