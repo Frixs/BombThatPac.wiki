@@ -1,10 +1,8 @@
 # Způsob testování aplikace
 
-Testování aplikace je, v našem případě, možné provést stejně jako u každé jiné aplikace, bez ohledu na to, zda je to hra. Vývoj hry je za pomoci herního enginu Unity3D, kde je již spoustu mechanik předem hotových, a zjednodušeně řečeno, my je používáme jako knihovnu v našem projektu.
+Hru samotnou je možné otestovat pomocí jednotkových testů, které zahrnují kolize a speciální předměty. Jednotkové testy jsou tvořeny pomocí zabudované funkce v Unity3D - Test Runner. Jednotkové testy zahrnují kolize se všemi jednotkami ve hře + ověření funkčnosti speciálních předmětů.
 
-Projekt je nastavený na dobu 3 měsíců a s ohledem na to, že se jedná o počítačovou hru, tak rozsahem není nijak monstrózní. Hra je rozsahově veliká přibližně jako známé hře Bomberman, od které taktéž přebíráme část nápadu. Jedná se i o první projekt, který jsme v tomto prostředí vyvíjeli. Kód je navíc řádně dokumentován. Z důsledků těchto faktorů zde nemáme žádné jednotkové testy. Ovšem při větším projektu by tyto testy byly určitě nezbytnou součástí.
-
-Pro naší aplikaci jsme se tedy rozhodli zaměřit testování pouze na play-test, tzn. testování a reakce na hráčích dané hry. Plán je takový, že několika dvojicím předložíme hru a budeme sledovat jejich reakce při prvním spuštění, potíže, pokud nějaké nastanou a všechny další možné faktory, které pak zahrneme do sledování. Na závěr, po dostačující množině testerů, uděláme souhrn statistik a podle nich se pokusíme hru upravit, a pokud budou změny zásadní, tak je potřeba celý proces testování opakovat.
+Pro naší aplikaci jsme se rozhodli zaměřit testování na play-test, tzn. testování a reakce na hráčích dané hry. Plán je takový, že několika dvojicím předložíme hru a budeme sledovat jejich reakce při prvním spuštění, potíže, pokud nějaké nastanou a všechny další možné faktory, které pak zahrneme do sledování. Na závěr, po dostačující množině testerů, uděláme souhrn statistik a podle nich se pokusíme hru upravit, a pokud budou změny zásadní, tak je potřeba celý proces testování opakovat.
 
 ## Hlavní prvky pozorování:
 * První spuštění hry (orientace v menu).
@@ -18,3 +16,11 @@ Hráči bude předložena předinstalovaná hra, kterou může spustit. Jakýkol
 
 ### 2. Balancování hry.
 Test je potřeba provést několikrát, aby nebylo možné udělat ukvapený závěr, který není třeba. Ve hře se vyskytuje několik předmětů, které hráči dávaji různé schopnosti, včetně jeho bomby. Je potřeba zjistit zda si tyto předměty jsou rovny a třeba není jeden z nich o tolik silnější než ostatní, že dokáže hráči instantně vyhrát hru. Budou se sledovat všechny mechaniky od rychlosti hráče, dosahu bomby až právě po zmíněné předměty.
+
+## Testerský dotazník:
+* Myslíte si, že pohyb v uživatelském rozhraní je pohodlný a snadno se v něm orientuje?
+* Měli jste nějaký problém s nalezením prvků v uživatelském rozhraní? Pokud ano, jaké.
+* Věděli jste co dělat při startu hry a co je cílem hry?
+* Myslíte si, že by měla být bomba překážkou pro duchy?
+* Myslíte si, že jsou speciální předměty vyvážené pro hratelnost hry?
+* Dodělali by jste nějaké další předměty? Popřípadě jaké.
