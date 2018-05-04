@@ -24,3 +24,11 @@ Test je potřeba provést několikrát, aby nebylo možné udělat ukvapený zá
 * Myslíte si, že by měla být bomba překážkou pro duchy?
 * Myslíte si, že jsou speciální předměty vyvážené pro hratelnost hry?
 * Dodělali by jste nějaké další předměty? Popřípadě jaké.
+* Použili jste mechaniku posunu bomby?
+* Zrychlili by jste mechaniku posunu bomby?
+* Zvýšili by jste dosah posunu bomby?
+* Prodloužili by jste nějaké efekty předmětů (nebo zkrátili)? Popřípadě které.
+* Přijdou Vám postavičky hráčů dostatečně výrazné?
+* Máte přehled o dění ve hře? Popřípadě co Vám dělá problém.
+
+Možné odpovědi na otázky: [Ano | Spíše ano | Průměr | Spíše ne | Ne | Nejsem si jistý/á]
